@@ -6,6 +6,16 @@
 
 #### Roadmap
 
+##### 1.0.0
+first release
+
+##### 1.0-B6
+* webapp distribution for running under application server
+
+##### 1.0-B5
+* embeded scheduler altogether with dedicated inbound adapter
+* configuration file format changed to JSON
+
 ##### 1.0-B4
 * InMemoryCache outbound adapter - im memory key-value database with optional file persistance
 * destroy methods of configured adapters are invoked during the service shutdown
@@ -15,5 +25,3 @@
 
 ##### 1.0-B3
 * new JSON serializer: json-io
-
-#### 1.0.0
