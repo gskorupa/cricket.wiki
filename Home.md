@@ -13,8 +13,10 @@ first release
 * webapp distribution for running under application server
 
 ##### 1.0-B5
-* embeded scheduler altogether with dedicated inbound adapter
+* code refactoring - introducing Runner class
 * configuration file format changed to JSON
+* possibility to select service to run from the command line
+* embeded scheduler altogether with dedicated inbound adapter
 
 ##### 1.0-B4
 * InMemoryCache outbound adapter - im memory key-value database with optional file persistance
