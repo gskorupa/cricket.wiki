@@ -11,6 +11,8 @@ first release
 
 ##### 1.0-B6
 * webapp distribution for running under application server
+* data persistance for active scheduler events
+* configuring events to initiate Scheduler adapter
 
 ##### 1.0-B5
 * code refactoring - introducing Runner class
