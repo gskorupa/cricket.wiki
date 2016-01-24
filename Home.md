@@ -1,6 +1,6 @@
 # Cricket Microservices Framework
 
-**Status:** release 1.0-B4 during development
+**Status:** release 1.0-B5 during development
 
 > Caution! The project roadmap, Cricket features and architecture are not stable till release 1.0.0
 
