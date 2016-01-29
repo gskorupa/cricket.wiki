@@ -1,6 +1,6 @@
 # Cricket Microservices Framework
 
-**Status:** release 1.0-B5 during development
+**Status:** release 1.0-B6 during development
 
 > Caution! The project roadmap, Cricket features and architecture are not stable till release 1.0.0
 
@@ -9,10 +9,15 @@
 ##### 1.0.0
 first release
 
-##### 1.0-B6
+##### 1.0-B7
 * webapp distribution for running under application server
+* small fixes
+* service template for webapp mode
+
+##### 1.0-B6
 * data persistance for active scheduler events
 * configuring events to initiate Scheduler adapter
+* service template for standalone mode
 
 ##### 1.0-B5
 * code refactoring - introducing Runner class
@@ -24,7 +29,7 @@ first release
 * InMemoryCache outbound adapter - im memory key-value database with optional file persistance
 * destroy methods of configured adapters are invoked during the service shutdown
 * switching to java 1.8
-* unigue ID generated for events
+* unique ID generated for events
 * refactoring - encapsulating http request in event object
 
 ##### 1.0-B3
