@@ -1,6 +1,8 @@
 # Cricket Microservices Framework
 
-**Status:** release 1.0-B6 during development
+**Status / decision log** 
+* 20 March, 2016 - development of adapters moved to https://github.com/gskorupa/cricket-starter
+* 20 March, 2016 - Cricket repository will be dedicated to the core development
 
 > Caution! The project roadmap, Cricket features and architecture are not stable till release 1.0.0
 
