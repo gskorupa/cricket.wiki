@@ -10,11 +10,11 @@
 first GA release
 
 ##### 1.0-B8
-* service UUID
+* generate service UUID on start
 
 ##### 1.0-B7
 * small fixes
-* service template for webapp mode
+* LoggerAdapter fixes
 
 ##### 1.0-B6
 * data persistance for active scheduler events
