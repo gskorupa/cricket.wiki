@@ -7,10 +7,12 @@
 #### Roadmap
 
 ##### 1.0.0
-first release
+first GA release
+
+##### 1.0-B8
+* service UUID
 
 ##### 1.0-B7
-* webapp distribution for running under application server
 * small fixes
 * service template for webapp mode
 
