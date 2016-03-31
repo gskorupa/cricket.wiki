@@ -1,6 +1,7 @@
 # Cricket Microservices Framework
 
 **Status / decision log** 
+* 31 March, 2016 - microservice project template is not needed in Cricket repository (duplicates cricket-starter project)
 * 20 March, 2016 - development of adapters moved to https://github.com/gskorupa/cricket-starter
 * 20 March, 2016 - Cricket repository will be dedicated to the core development
 
@@ -10,6 +11,15 @@
 
 ##### 1.0.0
 first GA release
+
+##### 1.0-B9
+* log file configuration
+* configurable persistence for KeyValueCacheAdapter
+* default security filter
+* new methods for simplified event logging
+* multiple configurations for the same adapter interface
+* StandardResult
+* remove files related to project template
 
 ##### 1.0-B8
 * generate service UUID on start
