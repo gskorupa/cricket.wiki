@@ -1,6 +1,6 @@
 # Cricket Microservices Framework
 
-> I will focus more on the project soon. //GS  March 11, 2017
+> I will focus more on the project soon. //GS,  March 11, 2017
 
 **Status / decision log** 
 * 31 March, 2016 - microservice project template is not needed in Cricket repository (duplicates cricket-starter project)
