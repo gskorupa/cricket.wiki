@@ -2,7 +2,7 @@ Cricket contains a pre-configured website, which we can quickly run after fillin
 
 One of the ways to customize the template is to modify its sources. The source files are located in the `www` subfolder inside the folder where Cricket was installed. The template consists of `index.html` and the contents of the `theme1` subfolder.
 
-The second way is to modify selected files online using the Content Management module.
+The second way, described below, is to modify selected files online using the Content Management module.
 
 ## Configuration files
 
