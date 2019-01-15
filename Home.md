@@ -2,7 +2,7 @@
 
 [Microsite Quickstart](Microsite:-Getting-Started)
 
-[Usage Scenarios](UsageScenarios)
+[Usage Scenarios](Usage-Scenarios)
 
 [Features](Features)
 
