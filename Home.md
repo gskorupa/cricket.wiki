@@ -1,6 +1,6 @@
 # Cricket Microservices Framework
 
-[Microsite Quickstart](Microsite:-Getting-Started)
+[Microsite Quickstart](Microsite-Quickstart)
 
 [Usage Scenarios](Usage-Scenarios)
 
