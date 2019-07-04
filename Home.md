@@ -10,5 +10,5 @@
 
 [Technologies](Technologies)
 
-[How To](Howto)
+[How To](How-to)
 
