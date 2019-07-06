@@ -1,4 +1,4 @@
-# Dockerized 
+# Dockerized Microsite service
 
 ## Run microsite using Docker
 
