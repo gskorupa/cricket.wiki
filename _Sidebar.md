@@ -6,3 +6,4 @@
   - [Configuration](configuration)
 * 1.x
   - [Version 1.x](about_1.x)
+  - [Microsite Quickstart](Microsite-Quickstart)
