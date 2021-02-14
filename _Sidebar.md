@@ -7,3 +7,8 @@
 * 1.x
   - [Version 1.x](about_1.x)
   - [Microsite Quickstart](Microsite-Quickstart)
+  - [Microservices Quickstart](Microservice-Quickstart)
+  - [Usage Scenarios](Usage-Scenarios)
+  - [Features](Features)
+  - [Technologies](Technologies)
+  - [How to](How-to)
